@@ -3,136 +3,197 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Devlemonde — Vidéos publicitaires IA qui arrêtent le scroll</title>
-<meta name="description" content="Devlemonde conçoit et produit des vidéos publicitaires avec l'IA : le rendu d'un studio, la vitesse d'une machine. Livrées en 72 h, dans tous les formats. Pour tous les commerces et toutes les marques.">
-<meta property="og:title" content="Devlemonde — Vidéos publicitaires IA">
-<meta property="og:description" content="Le rendu d'un studio, la vitesse d'une machine. Vidéos publicitaires IA livrées en 72 h.">
+<title>Devlemonde — Pubs vidéo IA livrées en 72 h</title>
+<meta name="description" content="Restaurants, boutiques, e-commerce : des vidéos publicitaires au rendu studio, prêtes pour Instagram, TikTok et vos écrans. Livrées en 72 h, dès 349 €.">
+<link rel="canonical" href="https://devlemondeagency.fr/">
+<meta property="og:title" content="Devlemonde — Pubs vidéo IA livrées en 72 h">
+<meta property="og:description" content="Le rendu d'un studio, la vitesse d'une machine. Vidéos publicitaires IA pour restaurants, boutiques et e-commerce — dès 349 €.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://devlemondeagency.fr/">
+<meta property="og:image" content="https://devlemondeagency.fr/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0A08">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0C0A'/%3E%3Cpath d='M20 44V20h11c8 0 13 4.7 13 12s-5 12-13 12H20zm7-6h3.6c4 0 6.4-2.1 6.4-6s-2.4-6-6.4-6H27v12z' fill='%23E8853C'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Devlemonde",
+  "description": "Agence de publicité vidéo assistée par IA : vidéos publicitaires livrées en 72 h, tous formats, dès 349 €.",
+  "url": "https://devlemondeagency.fr/",
+  "email": "atto@devlemondeagency.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Athis-Mons", "addressRegion": "Île-de-France", "addressCountry": "FR"},
+  "priceRange": "349 € - 1 290 €",
+  "areaServed": "FR",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Offres Devlemonde",
+    "itemListElement": [
+      {"@type": "Offer", "name": "Découverte", "price": "349", "priceCurrency": "EUR", "description": "1 vidéo publicitaire + 2 variantes d'accroche, 1 format, livraison 72 h"},
+      {"@type": "Offer", "name": "Studio", "price": "790", "priceCurrency": "EUR", "description": "2 vidéos par mois, tous formats, retouches incluses, sans engagement"},
+      {"@type": "Offer", "name": "Signature", "price": "1290", "priceCurrency": "EUR", "description": "Campagne de 3 vidéos + déclinaisons multi-formats, direction créative dédiée"}
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Combien coûte une vidéo publicitaire ?", "acceptedAnswer": {"@type": "Answer", "text": "Trois formules : Découverte 349 € (1 vidéo complète + 2 accroches, 1 format), Studio 790 €/mois (2 vidéos/mois, tous formats, retouches incluses) et Signature 1 290 € (campagne de 3 vidéos + direction créative). Devis gratuit sous 24 h, sans engagement."}},
+    {"@type": "Question", "name": "Je n'y connais rien à l'IA, est-ce fiable ?", "acceptedAnswer": {"@type": "Answer", "text": "Vous remplissez un brief de 5 minutes, sans technique. Chaque création est écrite, vérifiée et validée par un humain, et vous approuvez le concept avant la production."}},
+    {"@type": "Question", "name": "Et si la vidéo ne me plaît pas ?", "acceptedAnswer": {"@type": "Answer", "text": "Chaque offre inclut des variantes d'accroche et 2 séries de retouches. Si le concept validé ensemble n'est pas respecté, nous le refaisons."}},
+    {"@type": "Question", "name": "En combien de temps je reçois ma vidéo ?", "acceptedAnswer": {"@type": "Answer", "text": "Livraison en 72 h (48 h sur l'offre Studio). Vous recevez les fichiers en 9:16, 1:1 et 16:9, prêts pour Instagram, TikTok, Google et vos écrans en point de vente."}},
+    {"@type": "Question", "name": "Comment démarrer ?", "acceptedAnswer": {"@type": "Answer", "text": "Un formulaire de 5 minutes, une réponse sous 24 h avec devis et créneaux, un brief de 15 minutes — et votre première vidéo arrive en 72 h. Aucun engagement."}}
+  ]
+}
+</script>
 <style>
   :root{
-    --bg:#0B0A08; --bg2:#121009; --card:rgba(255,255,255,.035);
+    --bg:#0B0A08; --bg2:#100E0B; --card:rgba(255,255,255,.035);
     --line:rgba(255,255,255,.09); --text:#F5F1EA; --muted:#A79E92;
     --copper:#E8853C; --copper2:#C96A22; --glow:rgba(232,133,60,.32);
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{
-    background:var(--bg); color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-    -webkit-font-smoothing:antialiased; line-height:1.55; overflow-x:hidden;
-  }
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
   ::selection{background:var(--copper);color:#0B0A08}
   .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
-  section{padding:110px 0}
+  section{padding:104px 0}
   h1,h2,h3{letter-spacing:-.02em;line-height:1.08;font-weight:700}
-  h2{font-size:clamp(1.9rem,4vw,3.1rem);margin-bottom:18px}
-  .lead{color:var(--muted);font-size:clamp(1.02rem,1.6vw,1.25rem);max-width:640px}
-  .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--copper);margin-bottom:18px;font-weight:600}
+  h2{font-size:clamp(1.85rem,3.8vw,3rem);margin-bottom:16px}
+  .lead{color:var(--muted);font-size:clamp(1rem,1.5vw,1.2rem);max-width:640px}
+  .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--copper);margin-bottom:16px;font-weight:600}
 
-  /* NAV */
-  nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(11,10,8,.72);border-bottom:1px solid rgba(255,255,255,.06)}
-  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{font-weight:800;font-size:1.06rem;letter-spacing:-.01em;color:var(--text);text-decoration:none}
+  nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(11,10,8,.74);border-bottom:1px solid rgba(255,255,255,.06)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+  .logo{font-weight:800;font-size:1.05rem;color:var(--text);text-decoration:none;flex:none}
   .logo em{color:var(--copper);font-style:normal}
-  .nav-links{display:flex;gap:30px}
-  .nav-links a{color:var(--muted);text-decoration:none;font-size:.92rem;transition:color .2s}
+  .nav-links{display:flex;gap:26px}
+  .nav-links a{color:var(--muted);text-decoration:none;font-size:.9rem;transition:color .2s}
   .nav-links a:hover{color:var(--text)}
-  .nav-cta{background:linear-gradient(135deg,var(--copper),var(--copper2));color:#0B0A08!important;font-weight:700;padding:9px 18px;border-radius:999px;text-decoration:none;font-size:.9rem;transition:transform .2s,box-shadow .2s;box-shadow:0 0 0 rgba(232,133,60,0)}
+  .nav-cta{background:linear-gradient(135deg,var(--copper),var(--copper2));color:#0B0A08!important;font-weight:700;padding:9px 17px;border-radius:999px;text-decoration:none;font-size:.86rem;white-space:nowrap;transition:transform .2s,box-shadow .2s}
   .nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 24px var(--glow)}
-  @media(max-width:820px){.nav-links{display:none}}
+  @media(max-width:900px){
+    .nav-links{display:none}
+    .nav-mob{display:flex;gap:14px;font-size:.82rem}
+  }
+  @media(min-width:901px){.nav-mob{display:none}}
+  .nav-mob a{color:var(--muted);text-decoration:none}
 
-  /* HERO */
-  .hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:120px 0 80px;overflow:hidden}
-  .hero-bg{position:absolute;inset:0;background:url('assets/hero.jpg') center right/cover no-repeat;opacity:.92}
-  .hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,8,.97) 0%,rgba(11,10,8,.86) 38%,rgba(11,10,8,.25) 68%,rgba(11,10,8,.55) 100%)}
-  @media(max-width:820px){.hero-bg:after{background:linear-gradient(180deg,rgba(11,10,8,.6) 0%,rgba(11,10,8,.94) 55%)}}
+  .hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:116px 0 72px;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:url('assets/hero.webp') center right/cover no-repeat;opacity:.95}
+  .hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,8,.97) 0%,rgba(11,10,8,.88) 40%,rgba(11,10,8,.28) 70%,rgba(11,10,8,.6) 100%)}
+  @media(max-width:820px){.hero-bg:after{background:linear-gradient(180deg,rgba(11,10,8,.62) 0%,rgba(11,10,8,.95) 58%)}}
   .hero .wrap{position:relative;z-index:2}
-  .hero h1{font-size:clamp(2.5rem,5.6vw,4.6rem);max-width:13ch;margin-bottom:24px}
+  .hero h1{font-size:clamp(2.4rem,5.4vw,4.4rem);max-width:13ch;margin-bottom:22px}
   .hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--copper) 20%,#F2B36B 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero .lead{max-width:520px;margin-bottom:38px}
+  .hero .lead{max-width:540px;margin-bottom:34px}
   .cta-row{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;transition:transform .2s,box-shadow .25s;cursor:pointer;border:none}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 27px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;transition:transform .2s,box-shadow .25s;cursor:pointer;border:none;font-family:inherit}
   .btn-primary{background:linear-gradient(135deg,var(--copper),var(--copper2));color:#0B0A08;box-shadow:0 8px 30px -6px var(--glow)}
   .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 44px -6px var(--glow)}
   .btn-ghost{color:var(--text);border:1px solid var(--line);background:rgba(255,255,255,.03)}
   .btn-ghost:hover{background:rgba(255,255,255,.07);transform:translateY(-2px)}
-  .hero-note{margin-top:26px;color:var(--muted);font-size:.88rem}
+  .hero-note{margin-top:24px;color:var(--muted);font-size:.87rem}
   .hero-note b{color:var(--text);font-weight:600}
 
-  /* STRIP */
-  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0;background:rgba(255,255,255,.015)}
-  .strip-in{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-  .strip-item{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.92rem}
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0;background:rgba(255,255,255,.015)}
+  .strip-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .strip-item{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:.9rem}
   .strip-item b{color:var(--text);font-weight:600}
   .dot{width:6px;height:6px;border-radius:50%;background:var(--copper);box-shadow:0 0 12px var(--glow);flex:none}
 
-  /* CREATIONS */
-  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:54px}
-  @media(max-width:820px){.grid-2{grid-template-columns:1fr}}
-  .vcard{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:9/14;max-height:660px}
-  .vcard video{width:100%;height:100%;object-fit:cover;display:block}
-  .vcard .tag{position:absolute;left:16px;top:16px;background:rgba(11,10,8,.66);backdrop-filter:blur(10px);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--text)}
-  .vcard .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 20px;background:linear-gradient(0deg,rgba(11,10,8,.92),rgba(11,10,8,0));}
-  .vcard .cap b{display:block;font-size:1.12rem}
-  .vcard .cap span{color:var(--muted);font-size:.88rem}
-  .vcard.soon{display:flex;align-items:center;justify-content:center;text-align:center;background:
-    radial-gradient(60% 60% at 50% 40%,rgba(232,133,60,.09),transparent 70%);
-    border-style:dashed}
-  .vcard.soon .inner{padding:30px}
-  .vcard.soon b{font-size:1.3rem;display:block;margin-bottom:8px}
-  .vcard.soon p{color:var(--muted);font-size:.95rem;margin-bottom:20px}
+  .filters{display:flex;gap:9px;flex-wrap:wrap;margin:34px 0 26px}
+  .chip{background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--muted);padding:8px 16px;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit}
+  .chip:hover{color:var(--text)}
+  .chip.on{background:linear-gradient(135deg,var(--copper),var(--copper2));color:#0B0A08;border-color:transparent;font-weight:700}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+  .vcard{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:9/15;cursor:pointer}
+  .vcard video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+  .vcard .tag{position:absolute;left:10px;top:10px;background:rgba(11,10,8,.68);backdrop-filter:blur(8px);border:1px solid var(--line);padding:5px 11px;border-radius:999px;font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;font-weight:600;pointer-events:none}
+  .vcard .cap{position:absolute;left:0;right:0;bottom:0;padding:16px 14px 13px;background:linear-gradient(0deg,rgba(11,10,8,.94),rgba(11,10,8,0));pointer-events:none}
+  .vcard .cap b{display:block;font-size:.95rem;line-height:1.2}
+  .vcard .cap span{color:var(--muted);font-size:.76rem}
+  .vcard .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;transition:opacity .25s}
+  .vcard .play i{width:52px;height:52px;border-radius:50%;background:rgba(11,10,8,.55);border:1.5px solid rgba(255,255,255,.5);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:1rem;color:#fff;padding-left:3px}
+  .vcard.playing .play{opacity:0}
+  .vcard:hover{border-color:rgba(232,133,60,.5)}
+  .more-note{margin-top:22px;color:var(--muted);font-size:.85rem;text-align:center}
 
-  /* WHY */
-  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
   @media(max-width:820px){.why-grid{grid-template-columns:1fr}}
-  .wcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 26px}
-  .wcard .num{font-size:2rem;font-weight:800;background:linear-gradient(135deg,var(--copper),#F2B36B);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;margin-bottom:14px}
-  .wcard b{display:block;font-size:1.08rem;margin-bottom:8px}
-  .wcard p{color:var(--muted);font-size:.94rem}
+  .wcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+  .wcard .num{font-size:1.7rem;font-weight:800;background:linear-gradient(135deg,var(--copper),#F2B36B);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;margin-bottom:12px}
+  .wcard b{display:block;font-size:1.05rem;margin-bottom:7px}
+  .wcard p{color:var(--muted);font-size:.92rem}
 
-  /* METHOD */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px;counter-reset:step}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;counter-reset:step}
   @media(max-width:820px){.steps{grid-template-columns:1fr}}
-  .step{position:relative;padding:30px 26px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
-  .step:before{counter-increment:step;content:"0" counter(step);font-size:2.4rem;font-weight:800;color:rgba(232,133,60,.9);display:block;margin-bottom:16px;letter-spacing:-.04em}
-  .step b{display:block;font-size:1.1rem;margin-bottom:8px}
-  .step p{color:var(--muted);font-size:.94rem}
-  .step .time{display:inline-block;margin-top:14px;font-size:.8rem;color:var(--copper);border:1px solid rgba(232,133,60,.35);border-radius:999px;padding:4px 12px;font-weight:600}
+  .step{position:relative;padding:28px 24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+  .step:before{counter-increment:step;content:"0" counter(step);font-size:2.2rem;font-weight:800;color:rgba(232,133,60,.9);display:block;margin-bottom:14px;letter-spacing:-.04em}
+  .step b{display:block;font-size:1.06rem;margin-bottom:7px}
+  .step p{color:var(--muted);font-size:.92rem}
+  .step .time{display:inline-block;margin-top:13px;font-size:.78rem;color:var(--copper);border:1px solid rgba(232,133,60,.35);border-radius:999px;padding:4px 12px;font-weight:600}
 
-  /* OFFERS */
-  .offers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px;align-items:stretch}
+  .offers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;align-items:stretch}
   @media(max-width:940px){.offers{grid-template-columns:1fr}}
-  .offer{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px 28px;position:relative}
+  .offer{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 26px;position:relative}
   .offer.featured{border:1px solid rgba(232,133,60,.55);background:linear-gradient(180deg,rgba(232,133,60,.08),rgba(232,133,60,.02));box-shadow:0 20px 60px -30px var(--glow)}
-  .offer .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--copper),var(--copper2));color:#0B0A08;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 16px;border-radius:999px;white-space:nowrap}
-  .offer h3{font-size:1.15rem;margin-bottom:6px}
-  .offer .price{font-size:2.3rem;font-weight:800;letter-spacing:-.03em;margin:10px 0 2px}
-  .offer .price small{font-size:.95rem;color:var(--muted);font-weight:500;letter-spacing:0}
-  .offer .desc{color:var(--muted);font-size:.9rem;margin-bottom:22px}
-  .offer ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:28px;flex:1}
-  .offer li{display:flex;gap:10px;font-size:.93rem;color:#D8D2C8}
-  .offer li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--copper);margin-top:8px;flex:none;box-shadow:0 0 10px var(--glow)}
+  .offer .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--copper),var(--copper2));color:#0B0A08;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:6px 15px;border-radius:999px;white-space:nowrap}
+  .offer h3{font-size:1.12rem;margin-bottom:5px}
+  .offer .price{font-size:2.2rem;font-weight:800;letter-spacing:-.03em;margin:9px 0 2px}
+  .offer .price small{font-size:.9rem;color:var(--muted);font-weight:500;letter-spacing:0}
+  .offer .ht{color:var(--muted);font-size:.76rem}
+  .offer .desc{color:var(--muted);font-size:.88rem;margin:8px 0 20px}
+  .offer ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:26px;flex:1}
+  .offer li{display:flex;gap:9px;font-size:.91rem;color:#D8D2C8}
+  .offer li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--copper);margin-top:7px;flex:none;box-shadow:0 0 10px var(--glow)}
   .offer .btn{justify-content:center}
-  .offers-note{margin-top:22px;color:var(--muted);font-size:.85rem;text-align:center}
+  .offers-note{margin-top:20px;color:var(--muted);font-size:.83rem;text-align:center}
 
-  /* CONTACT */
-  .contact{border-top:1px solid var(--line);background:
-    radial-gradient(50% 90% at 50% 100%,rgba(232,133,60,.10),transparent 70%)}
-  .contact .wrap{text-align:center}
-  .contact h2{margin-bottom:14px}
-  .contact .lead{margin:0 auto 36px}
-  .contact .mail{margin-top:22px;color:var(--muted);font-size:.95rem}
-  .contact .mail a{color:var(--copper);text-decoration:none}
+  .faq{max-width:760px;margin:44px auto 0}
+  .faq details{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:10px;overflow:hidden}
+  .faq summary{padding:18px 22px;cursor:pointer;font-weight:600;font-size:1rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary:after{content:"+";color:var(--copper);font-size:1.3rem;font-weight:400;flex:none;transition:transform .2s}
+  .faq details[open] summary:after{transform:rotate(45deg)}
+  .faq .a{padding:0 22px 20px;color:var(--muted);font-size:.94rem}
 
-  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:.85rem}
+  .contact{border-top:1px solid var(--line);background:radial-gradient(50% 90% at 50% 100%,rgba(232,133,60,.10),transparent 70%)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:40px;align-items:start}
+  @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+  form .f{margin-bottom:14px}
+  form label{display:block;font-size:.84rem;color:var(--muted);margin-bottom:6px;font-weight:600}
+  form input,form textarea,form select{width:100%;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:13px 15px;color:var(--text);font-family:inherit;font-size:.95rem;outline:none;transition:border-color .2s}
+  form input:focus,form textarea:focus,form select:focus{border-color:rgba(232,133,60,.6)}
+  form textarea{min-height:110px;resize:vertical}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:.8rem;color:var(--muted);margin:6px 0 18px}
+  .consent input{width:auto;margin-top:2px}
+  .honey{display:none}
+  .form-alt{font-size:.84rem;color:var(--muted);margin-top:14px}
+  .form-alt a{color:var(--copper);text-decoration:none}
+  .contact-side h3{font-size:1.2rem;margin-bottom:12px}
+  .contact-side p{color:var(--muted);font-size:.94rem;margin-bottom:18px}
+  .contact-side ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+  .contact-side li{display:flex;gap:10px;color:#D8D2C8;font-size:.93rem}
+  .contact-side li:before{content:"—";color:var(--copper)}
+
+  footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.83rem}
   .foot-in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--copper)}
 
-  /* reveal */
-  .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-  .rv.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+  .rv{opacity:1;transform:none}
+  html.js .rv{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+  html.js .rv.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -144,62 +205,92 @@
       <a href="#creations">Créations</a>
       <a href="#methode">Méthode</a>
       <a href="#offres">Offres</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </div>
-    <a class="nav-cta" href="mailto:atto@devlemondeagency.com?subject=Demande%20de%20vid%C3%A9o%20%E2%80%94%20Devlemonde">Demander ma vidéo</a>
+    <div class="nav-mob">
+      <a href="#creations">Créations</a>
+      <a href="#offres">Offres</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="#contact">Lancer ma vidéo →</a>
   </div>
 </nav>
 
 <header class="hero">
   <div class="hero-bg"></div>
   <div class="wrap">
-    <h1>Chaque produit mérite sa <em>grande scène</em>.</h1>
-    <p class="lead">Devlemonde conçoit et produit des vidéos publicitaires avec l'IA&nbsp;: le rendu d'un studio, la vitesse d'une machine. Livrées en 72&nbsp;h, prêtes pour tous vos écrans.</p>
+    <h1>Vos pubs vidéo IA, <em>livrées en 72 h</em>.</h1>
+    <p class="lead">Restaurants, boutiques, e-commerce : des publicités au rendu studio, prêtes pour Instagram, TikTok et vos écrans — sans caméra, sans tournage, dès 349&nbsp;€.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="mailto:atto@devlemondeagency.com?subject=Demande%20de%20vid%C3%A9o%20%E2%80%94%20Devlemonde">Demander ma vidéo</a>
+      <a class="btn btn-primary" href="#contact">Lancer ma vidéo en 72 h →</a>
       <a class="btn btn-ghost" href="#creations">Voir les créations ↓</a>
     </div>
-    <p class="hero-note">Réponse sous 24&nbsp;h — <b>devis gratuit</b>, sans engagement.</p>
+    <p class="hero-note">Brief de <b>5 minutes</b> · Devis gratuit sous <b>24 h</b> · <b>Sans engagement</b></p>
   </div>
 </header>
 
 <div class="strip">
   <div class="wrap strip-in">
-    <div class="strip-item"><span class="dot"></span><b>Rendu studio</b>&nbsp;· produit par IA</div>
-    <div class="strip-item"><span class="dot"></span><b>Livraison 72&nbsp;h</b>&nbsp;· du brief à l'écran</div>
+    <div class="strip-item"><span class="dot"></span><b>Livraison 72 h</b>&nbsp;· du brief à l'écran</div>
+    <div class="strip-item"><span class="dot"></span><b>12+ créations</b>&nbsp;· 6 secteurs</div>
     <div class="strip-item"><span class="dot"></span><b>9:16 · 1:1 · 16:9</b>&nbsp;· tous vos formats</div>
-    <div class="strip-item"><span class="dot"></span><b>Tous secteurs</b>&nbsp;· commerces &amp; marques</div>
+    <div class="strip-item"><span class="dot"></span><b>Concept validé</b>&nbsp;· avant production</div>
   </div>
 </div>
 
 <section id="creations">
   <div class="wrap">
-    <span class="eyebrow rv">Créations</span>
+    <span class="eyebrow rv">Portfolio</span>
     <h2 class="rv">Des créations qui arrêtent le scroll.</h2>
-    <p class="lead rv">Chaque vidéo est pensée pour capter l'attention en deux secondes et donner envie de cliquer, réserver, acheter.</p>
-    <div class="grid-2">
-      <div class="vcard rv">
-        <span class="tag">Restauration</span>
-        <video autoplay muted loop playsinline preload="metadata" poster="assets/poster-restaurant.jpg">
-          <source src="assets/video-restaurant.mp4" type="video/mp4">
-        </video>
-        <div class="cap"><b>Burger signature</b><span>Texte d'accroche animé · format 9:16</span></div>
-      </div>
-      <div class="vcard rv">
-        <span class="tag">E-commerce</span>
-        <video autoplay muted loop playsinline preload="metadata" poster="assets/poster-sneaker.jpg">
-          <source src="assets/video-sneaker.mp4" type="video/mp4">
-        </video>
-        <div class="cap"><b>Sneaker motion</b><span>Révélation produit · format 9:16</span></div>
-      </div>
-      <div class="vcard soon rv">
-        <div class="inner">
-          <b>Votre produit ici.</b>
-          <p>La prochaine création Devlemonde peut être la vôtre — brief en 5 minutes.</p>
-          <a class="btn btn-primary" href="mailto:atto@devlemondeagency.com?subject=Demande%20de%20vid%C3%A9o%20%E2%80%94%20Devlemonde">Demander ma vidéo</a>
-        </div>
-      </div>
+    <p class="lead rv">Chaque vidéo est pensée pour capter l'attention dès les premières secondes et donner envie de cliquer, réserver, acheter.</p>
+    <div class="filters rv">
+      <button class="chip on" data-f="all">Tout</button>
+      <button class="chip" data-f="restaurant">Restaurant</button>
+      <button class="chip" data-f="beaute">Beauté</button>
+      <button class="chip" data-f="mode">Mode</button>
+      <button class="chip" data-f="tech">Tech</button>
+      <button class="chip" data-f="epicerie">Épicerie</button>
     </div>
+    <div class="grid" id="grid">
+      <div class="vcard rv" data-s="restaurant"><span class="tag">Restaurant</span>
+        <video preload="none" playsinline loop poster="assets/poster-restaurant.jpg"><source src="assets/video-restaurant.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Burger gourmet</b><span>Appétence · 9:16</span></div></div>
+      <div class="vcard rv" data-s="beaute"><span class="tag">Beauté</span>
+        <video preload="none" playsinline loop poster="assets/poster-serum.jpg"><source src="assets/video-serum.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Sérum or</b><span>Macro produit · 9:16</span></div></div>
+      <div class="vcard rv" data-s="restaurant"><span class="tag">Café</span>
+        <video preload="none" playsinline loop poster="assets/poster-cafe.jpg"><source src="assets/video-cafe.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Espresso glacé</b><span>Boisson · 9:16</span></div></div>
+      <div class="vcard rv" data-s="mode"><span class="tag">E-commerce</span>
+        <video preload="none" playsinline loop poster="assets/poster-sneaker.jpg"><source src="assets/video-sneaker.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Sneaker motion</b><span>Révélation produit · 9:16</span></div></div>
+      <div class="vcard rv" data-s="restaurant"><span class="tag">Restaurant</span>
+        <video preload="none" playsinline loop poster="assets/live-burger-signature-poster.jpg"><source src="assets/live-burger-signature.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Burger signature</b><span>Gastronomie · 9:16</span></div></div>
+      <div class="vcard rv" data-s="restaurant"><span class="tag">Restaurant</span>
+        <video preload="none" playsinline loop poster="assets/live-burger-chef-poster.jpg"><source src="assets/live-burger-chef.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Dressage du chef</b><span>Savoir-faire · 9:16</span></div></div>
+      <div class="vcard rv" data-s="beaute"><span class="tag">Beauté</span>
+        <video preload="none" playsinline loop poster="assets/live-soin-eclat-poster.jpg"><source src="assets/live-soin-eclat.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Soin éclat</b><span>Cosmétique · 9:16</span></div></div>
+      <div class="vcard rv" data-s="beaute"><span class="tag">Beauté</span>
+        <video preload="none" playsinline loop poster="assets/live-soin-du-visage-poster.jpg"><source src="assets/live-soin-du-visage.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Soin du visage</b><span>Rituel · 9:16</span></div></div>
+      <div class="vcard rv" data-s="beaute"><span class="tag">Beauté</span>
+        <video preload="none" playsinline loop poster="assets/live-soin-eclat-2-poster.jpg"><source src="assets/live-soin-eclat-2.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Éclat intense</b><span>Texture · 9:16</span></div></div>
+      <div class="vcard rv" data-s="mode"><span class="tag">Mode</span>
+        <video preload="none" playsinline loop poster="assets/live-collection-automne-poster.jpg"><source src="assets/live-collection-automne.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Collection automne</b><span>Fashion film · 9:16</span></div></div>
+      <div class="vcard rv" data-s="tech"><span class="tag">Tech</span>
+        <video preload="none" playsinline loop poster="assets/live-casque-audio-poster.jpg"><source src="assets/live-casque-audio.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Casque audio</b><span>Gadget · 9:16</span></div></div>
+      <div class="vcard rv" data-s="epicerie"><span class="tag">Épicerie</span>
+        <video preload="none" playsinline loop poster="assets/live-epices-du-monde-poster.jpg"><source src="assets/live-epices-du-monde.mp4" type="video/mp4"></video>
+        <div class="play"><i>▶</i></div><div class="cap"><b>Épices du monde</b><span>Produit · 9:16</span></div></div>
+    </div>
+    <p class="more-note rv">Touchez une création pour la lire · Votre produit peut être la prochaine.</p>
   </div>
 </section>
 
@@ -208,9 +299,9 @@
     <span class="eyebrow rv">Pourquoi la vidéo</span>
     <h2 class="rv">La vidéo courte, l'arme la plus rentable.</h2>
     <div class="why-grid">
-      <div class="wcard rv"><span class="num">2 s</span><b>L'attention se gagne en 2 secondes</b><p>Une accroche visuelle forte décide si l'on continue de scroller ou si l'on s'arrête — et achète.</p></div>
-      <div class="wcard rv"><span class="num">85 %</span><b>Le mobile d'abord</b><p>Vos clients regardent en vertical, sans le son, en marchant. Chaque création est pensée pour ce moment précis.</p></div>
-      <div class="wcard rv"><span class="num">×3</span><b>Un message, tous les formats</b><p>Instagram, TikTok, YouTube, écrans en boutique : une production, toutes les déclinaisons prêtes à publier.</p></div>
+      <div class="wcard rv"><span class="num">⚡</span><b>Tout se joue dès les premières secondes</b><p>Une accroche visuelle forte décide si l'on continue de scroller ou si l'on s'arrête — et achète.</p></div>
+      <div class="wcard rv"><span class="num">📱</span><b>Le mobile d'abord</b><p>Vos clients regardent en vertical, sans le son, en marchant. Chaque création est pensée pour ce moment précis.</p></div>
+      <div class="wcard rv"><span class="num">◫</span><b>Un message, tous les formats</b><p>Instagram, TikTok, YouTube, écrans en boutique : une production, toutes les déclinaisons prêtes à publier.</p></div>
     </div>
   </div>
 </section>
@@ -221,8 +312,8 @@
     <h2 class="rv">Trois étapes. Une vidéo prête à publier.</h2>
     <div class="steps">
       <div class="step rv"><b>Le brief</b><p>Vous racontez votre produit, votre cible et l'émotion visée. Un formulaire simple, rien de technique.</p><span class="time">5 minutes</span></div>
-      <div class="step rv"><b>Production IA</b><p>Direction créative, génération, montage : notre studio IA produit votre vidéo et sa variante d'accroche.</p><span class="time">48 à 72 h</span></div>
-      <div class="step rv"><b>Livraison</b><p>Vous recevez vos fichiers dans tous les formats, prêts à publier — avec les conseils de diffusion.</p><span class="time">Prêt à poster</span></div>
+      <div class="step rv"><b>Production &amp; validation</b><p>Notre studio écrit, génère et monte votre vidéo. Vous validez le concept avant la production finale.</p><span class="time">48 à 72 h</span></div>
+      <div class="step rv"><b>Livraison</b><p>Vos fichiers dans tous les formats, prêts à publier — avec les conseils de diffusion.</p><span class="time">Prêt à poster</span></div>
     </div>
   </div>
 </section>
@@ -236,6 +327,7 @@
       <div class="offer rv">
         <h3>Découverte</h3>
         <div class="price">349 € <small>une fois</small></div>
+        <div class="ht">prix HT</div>
         <div class="desc">Pour tester la qualité Devlemonde.</div>
         <ul>
           <li>1 vidéo publicitaire complète</li>
@@ -243,36 +335,53 @@
           <li>1 format au choix (9:16, 1:1 ou 16:9)</li>
           <li>Livraison sous 72 h</li>
         </ul>
-        <a class="btn btn-ghost" href="mailto:atto@devlemondeagency.com?subject=Offre%20D%C3%A9couverte%20%E2%80%94%20Devlemonde">Choisir Découverte</a>
+        <a class="btn btn-ghost" href="#contact">Choisir Découverte</a>
       </div>
       <div class="offer featured rv">
-        <span class="badge">Le plus choisi</span>
+        <span class="badge">Recommandé pour démarrer</span>
         <h3>Studio</h3>
         <div class="price">790 € <small>/ mois</small></div>
+        <div class="ht">prix HT · sans engagement</div>
         <div class="desc">Votre usine à vidéos, chaque mois.</div>
         <ul>
           <li>2 vidéos publicitaires par mois</li>
           <li>Variantes d'accroche incluses</li>
           <li>Tous les formats inclus</li>
-          <li>Retouches illimitées</li>
-          <li>Accès prioritaire (48 h)</li>
+          <li>2 séries de retouches incluses</li>
+          <li>Livraison en 48 h</li>
         </ul>
-        <a class="btn btn-primary" href="mailto:atto@devlemondeagency.com?subject=Offre%20Studio%20%E2%80%94%20Devlemonde">Choisir Studio</a>
+        <a class="btn btn-primary" href="#contact">Choisir Studio</a>
       </div>
       <div class="offer rv">
         <h3>Signature</h3>
         <div class="price">1 290 € <small>la campagne</small></div>
+        <div class="ht">prix HT</div>
         <div class="desc">Pour un lancement ou un temps fort.</div>
         <ul>
           <li>3 vidéos + déclinaisons multi-formats</li>
           <li>Direction créative dédiée</li>
           <li>Storytelling sur mesure</li>
           <li>Voix off &amp; sound design</li>
+          <li>Livraison en 5 jours</li>
         </ul>
-        <a class="btn btn-ghost" href="mailto:atto@devlemondeagency.com?subject=Offre%20Signature%20%E2%80%94%20Devlemonde">Choisir Signature</a>
+        <a class="btn btn-ghost" href="#contact">Choisir Signature</a>
       </div>
     </div>
-    <p class="offers-note rv">Prix de lancement — devis gratuit, sans engagement. Chaque projet est unique : parlons du vôtre.</p>
+    <p class="offers-note rv">Devis gratuit sous 24 h, sans engagement. Chaque projet est unique : parlons du vôtre.</p>
+  </div>
+</section>
+
+<section id="faq" style="background:rgba(255,255,255,.012);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow rv" style="display:block;text-align:center">FAQ</span>
+    <h2 class="rv" style="text-align:center">Vos questions, nos réponses.</h2>
+    <div class="faq">
+      <details class="rv"><summary>Combien coûte une vidéo publicitaire ?</summary><div class="a">Trois formules : Découverte 349 € (1 vidéo complète + 2 accroches, 1 format), Studio 790 €/mois (2 vidéos/mois, tous formats, retouches incluses, sans engagement) et Signature 1 290 € (campagne de 3 vidéos + direction créative). Devis gratuit sous 24 h.</div></details>
+      <details class="rv"><summary>Je n'y connais rien à l'IA, est-ce fiable ?</summary><div class="a">Vous remplissez un brief de 5 minutes, sans aucune technique. Chaque création est écrite, vérifiée et validée par un humain — et vous approuvez le concept avant la production finale. Regardez les créations de votre secteur dans le portfolio : c'est le même niveau pour vous.</div></details>
+      <details class="rv"><summary>Et si la vidéo ne me plaît pas ?</summary><div class="a">Chaque offre inclut des variantes d'accroche et 2 séries de retouches. Si le concept validé ensemble n'est pas respecté, nous le refaisons.</div></details>
+      <details class="rv"><summary>En combien de temps je la reçois, et où je peux l'utiliser ?</summary><div class="a">Livraison en 72 h (48 h sur l'offre Studio). Vous recevez les fichiers en 9:16, 1:1 et 16:9 — prêts pour Instagram, TikTok, Google et vos écrans en point de vente. Les droits de diffusion sont précisés au devis.</div></details>
+      <details class="rv"><summary>Comment on démarre ?</summary><div class="a">Un formulaire de 5 minutes, une réponse sous 24 h avec devis et créneaux, un brief de 15 minutes — et votre première vidéo arrive en 72 h. Aucun engagement.</div></details>
+    </div>
   </div>
 </section>
 
@@ -280,24 +389,67 @@
   <div class="wrap">
     <span class="eyebrow rv">Contact</span>
     <h2 class="rv">Parlons de votre produit.</h2>
-    <p class="lead rv">Décrivez votre besoin en quelques lignes — vous recevez une réponse et un devis sous 24&nbsp;h.</p>
-    <a class="btn btn-primary rv" href="mailto:atto@devlemondeagency.com?subject=Demande%20de%20vid%C3%A9o%20%E2%80%94%20Devlemonde">Demander ma vidéo</a>
-    <p class="mail rv">ou écrivez directement : <a href="mailto:atto@devlemondeagency.com">atto@devlemondeagency.com</a></p>
+    <div class="contact-grid">
+      <form action="https://formsubmit.co/atto@devlemondeagency.com" method="POST" class="rv">
+        <input type="hidden" name="_subject" value="Nouvelle demande — Devlemonde">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off">
+        <div class="f"><label for="nom">Votre nom</label><input id="nom" name="Nom" type="text" required placeholder="Prénom et nom"></div>
+        <div class="f"><label for="email">Votre e-mail</label><input id="email" name="Email" type="email" required placeholder="vous@exemple.fr"></div>
+        <div class="f"><label for="activite">Votre activité</label><input id="activite" name="Activite" type="text" placeholder="Restaurant, boutique, e-commerce…"></div>
+        <div class="f"><label for="message">Votre projet</label><textarea id="message" name="Message" required placeholder="Quel produit voulez-vous mettre en avant ? Pour quel écran ?"></textarea></div>
+        <label class="consent"><input type="checkbox" required> J'accepte que mes informations soient utilisées pour être recontacté(e) au sujet de ma demande.</label>
+        <button type="submit" class="btn btn-primary" style="width:100%">Envoyer ma demande →</button>
+        <p class="form-alt">ou écrivez directement : <a href="mailto:atto@devlemondeagency.com">atto@devlemondeagency.com</a></p>
+      </form>
+      <div class="contact-side rv">
+        <h3>Ce qui se passe ensuite</h3>
+        <p>Une vraie personne lit chaque demande et vous répond personnellement.</p>
+        <ul>
+          <li>Réponse sous 24 h avec devis et créneaux</li>
+          <li>Brief de 15 minutes (téléphone ou visio)</li>
+          <li>Concept validé avant production</li>
+          <li>Votre vidéo livrée en 72 h</li>
+        </ul>
+        <p style="margin-top:22px">Basé à Athis-Mons, Île-de-France — nous travaillons avec des clients partout en France.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap foot-in">
-    <span>© 2026 <b style="color:var(--text)">Devlemonde</b> — Athis-Mons, Île-de-France</span>
-    <span>SIRET 132 774 159 00017 · <a href="mailto:atto@devlemondeagency.com" style="color:var(--muted)">atto@devlemondeagency.com</a></span>
+    <span>© 2026 <b style="color:var(--text)">Devlemonde</b> — Athis-Mons, Île-de-France · SIRET 132 774 159 00017 · <a href="mentions-legales.html">Mentions légales &amp; confidentialité</a></span>
+    <span>Créations réalisées avec des outils d'IA générative · <a href="mailto:atto@devlemondeagency.com">atto@devlemondeagency.com</a></span>
   </div>
 </footer>
 
 <script>
-  const io = new IntersectionObserver((entries)=>{
-    for(const e of entries){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }
-  },{threshold:.15});
-  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.documentElement.classList.add('js');
+
+const io = new IntersectionObserver((es)=>{for(const e of es){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}},{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const chips = document.querySelectorAll('.chip');
+const cards = document.querySelectorAll('#grid .vcard');
+chips.forEach(ch=>ch.addEventListener('click',()=>{
+  chips.forEach(c=>c.classList.remove('on')); ch.classList.add('on');
+  const f = ch.dataset.f;
+  cards.forEach(card=>{ card.style.display = (f==='all'||card.dataset.s===f)?'':'none'; });
+}));
+
+let current=null;
+cards.forEach(card=>{
+  const v = card.querySelector('video');
+  card.addEventListener('click',()=>{
+    if(v.paused){
+      if(current && current!==v){ current.pause(); current.parentElement.classList.remove('playing'); }
+      v.play(); card.classList.add('playing'); current=v;
+    } else {
+      v.pause(); card.classList.remove('playing');
+    }
+  });
+});
 </script>
 </body>
 </html>
